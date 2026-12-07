@@ -13813,6 +13813,76 @@ endloop
 endfacet
 facet normal 0 0 1
 outer loop
+vertex 52.1 6.1 1.9
+vertex 52.9 6.1 1.9
+vertex 52.9 6.9 1.9
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 52.1 6.1 1.9
+vertex 52.9 6.9 1.9
+vertex 52.1 6.9 1.9
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 52.1 6.1 0
+vertex 52.9 6.1 0
+vertex 52.9 6.1 1.9
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 52.1 6.1 0
+vertex 52.9 6.1 1.9
+vertex 52.1 6.1 1.9
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 52.9 6.9 0
+vertex 52.1 6.9 0
+vertex 52.1 6.9 1.9
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 52.9 6.9 0
+vertex 52.1 6.9 1.9
+vertex 52.9 6.9 1.9
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 52.1 6.9 0
+vertex 52.1 6.1 0
+vertex 52.1 6.1 1.9
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 52.1 6.9 0
+vertex 52.1 6.1 1.9
+vertex 52.1 6.9 1.9
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 52.9 6.1 0
+vertex 52.9 6.9 0
+vertex 52.9 6.9 1.9
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 52.9 6.1 0
+vertex 52.9 6.9 1.9
+vertex 52.9 6.1 1.9
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
 vertex -1 -1 0
 vertex 54 -1 0
 vertex 54 8 0
@@ -13904,16 +13974,16 @@ endsolid skyline
 <!--LIVE:START-->
 **recently pushed**
 
-- [**arcade-game**](https://github.com/justutsav/arcade-game) — Retro pseudo-3-D motorcycle road racer demo: engine, three courses with maps, original … · `5d ago`
-- [**dsa-gym-starter**](https://github.com/justutsav/dsa-gym-starter) — Local DSA practice app in C++: editor, judge and a Claude Code coach · `7d ago`
-- [**Zentry-clone-Website**](https://github.com/justutsav/Zentry-clone-Website) — no description yet · `10d ago`
+- [**CubeTimer**](https://github.com/justutsav/CubeTimer) — A Rubik's cube timer that runs on your own computer and films every solve with your cam… · `today`
+- [**arcade-game**](https://github.com/justutsav/arcade-game) — Retro pseudo-3-D motorcycle road racer demo: engine, three courses with maps, original … · `6d ago`
+- [**dsa-gym-starter**](https://github.com/justutsav/dsa-gym-starter) — Local DSA practice app in C++: editor, judge and a Claude Code coach · `8d ago`
 
 **latest on [@Blaze_Age](https://youtube.com/@Blaze_Age)**
 
 - [Did Housing route in a Stables cause I am dumb XD](https://www.youtube.com/watch?v=YFCkKWRqB4Q) · `Jun 2026`
 - [Ghost of Tsushima-Part 1 || Blaze Age](https://www.youtube.com/watch?v=ROatxfHLVAs) · `Jan 2025`
 
-<sub>refreshed 06 Dec 2026, 16:10 IST · by a GitHub Actions cron, no hands involved</sub>
+<sub>refreshed 07 Dec 2026, 17:23 IST · by a GitHub Actions cron, no hands involved</sub>
 <!--LIVE:END-->
 
 ## `> numbers`
