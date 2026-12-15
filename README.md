@@ -13673,72 +13673,72 @@ endloop
 endfacet
 facet normal 0 0 1
 outer loop
-vertex 51.1 3.1 3.8
-vertex 51.9 3.1 3.8
-vertex 51.9 3.9 3.8
+vertex 51.1 3.1 3.9
+vertex 51.9 3.1 3.9
+vertex 51.9 3.9 3.9
 endloop
 endfacet
 facet normal 0 0 1
 outer loop
-vertex 51.1 3.1 3.8
-vertex 51.9 3.9 3.8
-vertex 51.1 3.9 3.8
+vertex 51.1 3.1 3.9
+vertex 51.9 3.9 3.9
+vertex 51.1 3.9 3.9
 endloop
 endfacet
 facet normal 0 -1 0
 outer loop
 vertex 51.1 3.1 0
 vertex 51.9 3.1 0
-vertex 51.9 3.1 3.8
+vertex 51.9 3.1 3.9
 endloop
 endfacet
 facet normal 0 -1 0
 outer loop
 vertex 51.1 3.1 0
-vertex 51.9 3.1 3.8
-vertex 51.1 3.1 3.8
+vertex 51.9 3.1 3.9
+vertex 51.1 3.1 3.9
 endloop
 endfacet
 facet normal 0 1 0
 outer loop
 vertex 51.9 3.9 0
 vertex 51.1 3.9 0
-vertex 51.1 3.9 3.8
+vertex 51.1 3.9 3.9
 endloop
 endfacet
 facet normal 0 1 0
 outer loop
 vertex 51.9 3.9 0
-vertex 51.1 3.9 3.8
-vertex 51.9 3.9 3.8
+vertex 51.1 3.9 3.9
+vertex 51.9 3.9 3.9
 endloop
 endfacet
 facet normal -1 0 0
 outer loop
 vertex 51.1 3.9 0
 vertex 51.1 3.1 0
-vertex 51.1 3.1 3.8
+vertex 51.1 3.1 3.9
 endloop
 endfacet
 facet normal -1 0 0
 outer loop
 vertex 51.1 3.9 0
-vertex 51.1 3.1 3.8
-vertex 51.1 3.9 3.8
+vertex 51.1 3.1 3.9
+vertex 51.1 3.9 3.9
 endloop
 endfacet
 facet normal 1 0 0
 outer loop
 vertex 51.9 3.1 0
 vertex 51.9 3.9 0
-vertex 51.9 3.9 3.8
+vertex 51.9 3.9 3.9
 endloop
 endfacet
 facet normal 1 0 0
 outer loop
 vertex 51.9 3.1 0
-vertex 51.9 3.9 3.8
-vertex 51.9 3.1 3.8
+vertex 51.9 3.9 3.9
+vertex 51.9 3.1 3.9
 endloop
 endfacet
 facet normal 0 0 1
@@ -14023,72 +14023,142 @@ endloop
 endfacet
 facet normal 0 0 1
 outer loop
-vertex 52.1 5.1 2.8
-vertex 52.9 5.1 2.8
-vertex 52.9 5.9 2.8
+vertex 52.1 5.1 2.9
+vertex 52.9 5.1 2.9
+vertex 52.9 5.9 2.9
 endloop
 endfacet
 facet normal 0 0 1
 outer loop
-vertex 52.1 5.1 2.8
-vertex 52.9 5.9 2.8
-vertex 52.1 5.9 2.8
+vertex 52.1 5.1 2.9
+vertex 52.9 5.9 2.9
+vertex 52.1 5.9 2.9
 endloop
 endfacet
 facet normal 0 -1 0
 outer loop
 vertex 52.1 5.1 0
 vertex 52.9 5.1 0
-vertex 52.9 5.1 2.8
+vertex 52.9 5.1 2.9
 endloop
 endfacet
 facet normal 0 -1 0
 outer loop
 vertex 52.1 5.1 0
-vertex 52.9 5.1 2.8
-vertex 52.1 5.1 2.8
+vertex 52.9 5.1 2.9
+vertex 52.1 5.1 2.9
 endloop
 endfacet
 facet normal 0 1 0
 outer loop
 vertex 52.9 5.9 0
 vertex 52.1 5.9 0
-vertex 52.1 5.9 2.8
+vertex 52.1 5.9 2.9
 endloop
 endfacet
 facet normal 0 1 0
 outer loop
 vertex 52.9 5.9 0
-vertex 52.1 5.9 2.8
-vertex 52.9 5.9 2.8
+vertex 52.1 5.9 2.9
+vertex 52.9 5.9 2.9
 endloop
 endfacet
 facet normal -1 0 0
 outer loop
 vertex 52.1 5.9 0
 vertex 52.1 5.1 0
-vertex 52.1 5.1 2.8
+vertex 52.1 5.1 2.9
 endloop
 endfacet
 facet normal -1 0 0
 outer loop
 vertex 52.1 5.9 0
-vertex 52.1 5.1 2.8
-vertex 52.1 5.9 2.8
+vertex 52.1 5.1 2.9
+vertex 52.1 5.9 2.9
 endloop
 endfacet
 facet normal 1 0 0
 outer loop
 vertex 52.9 5.1 0
 vertex 52.9 5.9 0
-vertex 52.9 5.9 2.8
+vertex 52.9 5.9 2.9
 endloop
 endfacet
 facet normal 1 0 0
 outer loop
 vertex 52.9 5.1 0
-vertex 52.9 5.9 2.8
-vertex 52.9 5.1 2.8
+vertex 52.9 5.9 2.9
+vertex 52.9 5.1 2.9
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 52.1 4.1 5.1
+vertex 52.9 4.1 5.1
+vertex 52.9 4.9 5.1
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 52.1 4.1 5.1
+vertex 52.9 4.9 5.1
+vertex 52.1 4.9 5.1
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 52.1 4.1 0
+vertex 52.9 4.1 0
+vertex 52.9 4.1 5.1
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 52.1 4.1 0
+vertex 52.9 4.1 5.1
+vertex 52.1 4.1 5.1
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 52.9 4.9 0
+vertex 52.1 4.9 0
+vertex 52.1 4.9 5.1
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 52.9 4.9 0
+vertex 52.1 4.9 5.1
+vertex 52.9 4.9 5.1
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 52.1 4.9 0
+vertex 52.1 4.1 0
+vertex 52.1 4.1 5.1
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 52.1 4.9 0
+vertex 52.1 4.1 5.1
+vertex 52.1 4.9 5.1
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 52.9 4.1 0
+vertex 52.9 4.9 0
+vertex 52.9 4.9 5.1
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 52.9 4.1 0
+vertex 52.9 4.9 5.1
+vertex 52.9 4.1 5.1
 endloop
 endfacet
 facet normal 0 0 1
@@ -14184,16 +14254,16 @@ endsolid skyline
 <!--LIVE:START-->
 **recently pushed**
 
-- [**dsa-gym-starter**](https://github.com/justutsav/dsa-gym-starter) — Local DSA practice app in C++: editor, judge and a Claude Code coach · `yesterday`
-- [**whatsapp-web-snap-sidebar**](https://github.com/justutsav/whatsapp-web-snap-sidebar) — Hide, collapse & resize the WhatsApp Web chat list (sidebar). Free browser extension fo… · `5d ago`
-- [**CubeTimer**](https://github.com/justutsav/CubeTimer) — A Rubik's cube timer that runs on your own computer and films every solve with your cam… · `8d ago`
+- [**dsa-gym-starter**](https://github.com/justutsav/dsa-gym-starter) — Local DSA practice app in C++: editor, judge and a Claude Code coach · `today`
+- [**whatsapp-web-snap-sidebar**](https://github.com/justutsav/whatsapp-web-snap-sidebar) — Hide, collapse & resize the WhatsApp Web chat list (sidebar). Free browser extension fo… · `today`
+- [**CubeTimer**](https://github.com/justutsav/CubeTimer) — A Rubik's cube timer that runs on your own computer and films every solve with your cam… · `9d ago`
 
 **latest on [@Blaze_Age](https://youtube.com/@Blaze_Age)**
 
 - [Did Housing route in a Stables cause I am dumb XD](https://www.youtube.com/watch?v=YFCkKWRqB4Q) · `Jun 2026`
 - [Ghost of Tsushima-Part 1 || Blaze Age](https://www.youtube.com/watch?v=ROatxfHLVAs) · `Jan 2025`
 
-<sub>refreshed 14 Dec 2026, 23:19 IST · by a GitHub Actions cron, no hands involved</sub>
+<sub>refreshed 16 Dec 2026, 03:27 IST · by a GitHub Actions cron, no hands involved</sub>
 <!--LIVE:END-->
 
 ## `> numbers`
