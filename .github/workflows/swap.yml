@@ -1,0 +1,24 @@
+name: Swap colours
+
+# Pink one day, burgundy the next. A README cannot run scripts, so this points its pictures at the other folder.
+on:
+  schedule:
+    - cron: "17 0 * * *" # daily, 05:47 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: point the README at the other set
+        run: |
+          if grep -q 'assets/pink/' README.md; then from=pink to=burgundy; else from=burgundy to=pink; fi
+          sed -i "s#assets/$from/#assets/$to/#g" README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Today: $to"
+          git push
